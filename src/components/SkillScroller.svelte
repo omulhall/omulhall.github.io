@@ -1,6 +1,7 @@
 <script lang="ts">
     import { slide } from "svelte/transition";
     import { quintOut } from "svelte/easing";
+    import { untrack } from "svelte";
 
     interface Props {
         items: string[];
@@ -10,8 +11,44 @@
 
     let { items, title, speed = 20 }: Props = $props();
     let expanded = $state(false);
+    let scroller: HTMLDivElement;
+    let track: HTMLDivElement;
+    let repeatCount = $state(2);
 
-    let trackItems = $derived(Array.isArray(items) && items.length > 0 ? [...items, ...items] : []);
+    let trackItems = $derived(
+        Array.isArray(items) && items.length > 0
+            ? Array.from({ length: repeatCount }).flatMap(() => items)
+            : [],
+    );
+
+    function updateRepeatCount() {
+        if (!scroller || !track || !Array.isArray(items) || items.length === 0) return;
+
+        const count = untrack(() => repeatCount);
+        const containerWidth = scroller.clientWidth;
+        const setWidth = track.scrollWidth / count;
+
+        if (!containerWidth || !setWidth) return;
+
+        const needed = Math.max(2, Math.ceil(containerWidth / setWidth) + 1);
+        if (needed !== count) {
+            repeatCount = needed;
+        }
+    }
+
+    $effect(() => {
+        if (typeof window === "undefined") return;
+
+        // Re-run when the item list changes
+        const _ = items;
+        updateRepeatCount();
+
+        const observer = new ResizeObserver(() => updateRepeatCount());
+        if (scroller) observer.observe(scroller);
+        if (track) observer.observe(track);
+
+        return () => observer.disconnect();
+    });
 </script>
 
 {#if title}
@@ -23,15 +60,17 @@
 {#if Array.isArray(items) && items.length > 0}
     <div
         class="skill-scroller-wrapper"
+        class:expanded
         role="group"
         aria-label={title ? `${title} scroller` : "Skill scroller"}
         onmouseenter={() => (expanded = true)}
         onmouseleave={() => (expanded = false)}
     >
-        <div class="skill-scroller" class:expanded>
+        <div class="skill-scroller" bind:this={scroller}>
             <div
                 class="skill-scroller-track"
-                style={`--scroll-duration: ${speed}s;`}
+                bind:this={track}
+                style={`--scroll-duration: ${speed}s; --scroll-offset: -${100 / repeatCount}%;`}
                 role="list"
                 aria-label={title ? `${title} scroller` : "Skill scroller"}
             >
@@ -46,6 +85,7 @@
                     </span>
                 {/each}
             </div>
+            <div class="skill-scroller-fade" aria-hidden="true"></div>
         </div>
 
         {#if expanded}
@@ -88,29 +128,34 @@
     }
 
     /* Left and right fade overlays */
-    .skill-scroller::before,
-    .skill-scroller::after {
+    .skill-scroller-fade {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .skill-scroller-fade::before,
+    .skill-scroller-fade::after {
         content: "";
         position: absolute;
         top: 0;
         bottom: 0;
         width: 2.5rem;
         pointer-events: none;
-        z-index: 1;
     }
 
-    .skill-scroller::before {
+    .skill-scroller-fade::before {
         left: 0;
         background: linear-gradient(to right, rgb(var(--page)), transparent);
     }
 
-    .skill-scroller::after {
+    .skill-scroller-fade::after {
         right: 0;
         background: linear-gradient(to left, rgb(var(--page)), transparent);
     }
 
-    .skill-scroller.expanded::before,
-    .skill-scroller.expanded::after {
+    .skill-scroller-wrapper.expanded .skill-scroller-fade {
         display: none;
     }
 
@@ -168,7 +213,7 @@
             transform: translate3d(0, 0, 0);
         }
         100% {
-            transform: translate3d(-50%, 0, 0);
+            transform: translate3d(var(--scroll-offset, -50%), 0, 0);
         }
     }
 

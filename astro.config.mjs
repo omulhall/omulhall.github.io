@@ -25,5 +25,12 @@ export default defineConfig({
             fallbacks: ["serif"],
             options: {},
         },
+        {
+            provider: fontProviders.google(),
+            name: "Libre Baskerville",
+            cssVariable: "--font-libre-baskerville",
+            fallbacks: ["serif"],
+            options: {},
+        },
     ],
 });

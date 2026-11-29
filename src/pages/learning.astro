@@ -1,0 +1,73 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import BackgroundGrid from "../components/BackgroundGrid.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<BackgroundGrid />
+		<Header />
+		<main>
+			<h1>Reflections from Talks</h1>
+			<h2>Gillian's Place's Career Journey</h2>
+			<p>
+				Our ISE Public Engagement Officer, Gillian Place, gave us a talk walking us through
+				her career journey so far. She initially got an arts degree but when she saw the
+				increase in demand for software engineers after the dot com crash, she took the
+				opportunity to pivot and reskill. This showed me the importance of not being afraid
+				to pivot your career path in reaction to industry demands.
+			</p>
+
+			<p>
+				If there was one thing to take from the talk Gillian told us, it would be that
+				<b> building it right ≠ building the right thing.</b> I feel I have made this
+				mistake many times in my previous projects, and it is something I will remember for
+				all of my projects going forward.
+			</p>
+
+			<h2>Large company residency vs startup residency</h2>
+			<p>
+				Óran Fleming and Ciaran Lynch, both ISE students in their final years of the course,
+				retold their experiences of their resedencies throughout ISE. Ciaran had taken one
+				of his resendencies at a young startup where he was able to talk with and even
+				challenge the founder with his ideas. His story opened up a possibility that I
+				didn't even know was possible through ISE.
+			</p>
+
+			<p>
+				Óran won the Student Volunteer Of The Year award for 2025, something that he didn't
+				even know he was nominated for! What I understood from this is that if you are
+				passionate about a certain issue or field, and you work consistenly at it, then
+				success will come your way.
+			</p>
+
+			<p>
+				Ciaran also advised us to accept and learn office politics as part of the job when
+				working for large multi-nationals and to be a respectful teammate to those working
+				with you and those above you. I found this to be a really practical piece of advice
+				and something that I haven't heard from other ISE students before.
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	h1 {
+		text-align: center;
+		margin: auto 0;
+		padding: 1em;
+		font-size: 2.5rem;
+		max-width: 720px;
+	}
+	p {
+		width: 1000px;
+	}
+</style>
