@@ -62,6 +62,22 @@ import cvPdf from "../assets/cv.pdf";
 </html>
 
 <style>
+	main {
+		display: flex;
+		align-items: flex-start;
+		flex-wrap: nowrap;
+		gap: 8rem;
+		width: 100%;
+		max-width: 100%;
+	}
+	main > * + * {
+		margin-left: 0;
+	}
+	.about {
+		flex: 1 1 0;
+		min-width: 0;
+		margin-left: 2rem;
+	}
 	.intro {
 		text-align: center;
 		padding: 1em;
@@ -79,11 +95,14 @@ import cvPdf from "../assets/cv.pdf";
 	}
 
 	.scrollers {
-		flex: 1 1 50%;
+		flex: 1 1 0;
+		min-width: 0;
+		max-width: 400px;
 		display: flex;
 		flex-direction: column;
 		gap: 1rem;
 		padding: 2em 0;
+		margin-right: 2rem;
 	}
 
 	.scroller-label {
@@ -92,9 +111,14 @@ import cvPdf from "../assets/cv.pdf";
 	}
 
 	@media (max-width: 768px) {
-		.about-layout {
+		main {
 			flex-direction: column;
 			gap: 2rem;
+		}
+		.about,
+		.scrollers {
+			flex-basis: auto;
+			width: 100%;
 		}
 	}
 </style>
