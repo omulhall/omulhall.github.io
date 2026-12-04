@@ -80,7 +80,6 @@ p {
     word-break: break-word;
     text-wrap: pretty;
     hyphens: auto;
-    /*margin-bottom: 1em;*/
 }
 p + p {
     margin-top: 0;
