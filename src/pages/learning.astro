@@ -4,6 +4,7 @@ import BackgroundGrid from "../components/BackgroundGrid.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+import hiltImage from "../assets/hilt.jpg";
 ---
 
 <!doctype html>
@@ -15,7 +16,9 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 		<BackgroundGrid />
 		<Header />
 		<main>
-			<h1>Reflections from Talks</h1>
+			<section>
+				<h1>Reflections from Talks</h1>
+			</section>
 			<h2>Gillian's Place's Career Journey</h2>
 			<p>
 				Our ISE Public Engagement Officer, Gillian Place, gave us a talk walking us through
@@ -54,20 +57,57 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 				with you and those above you. I found this to be a really practical piece of advice
 				and something that I haven't heard from other ISE students before.
 			</p>
+
+			<h2>Hilt Interview Workshop</h2>
+			<div class="hilt-section">
+				<img class="hilt-image" src={hiltImage.src} alt="Hilt interview workshop" />
+				<p>
+					Sinéad English from Hilt gave us an interview workshop preparing us for our mock
+					interview that were coming up. She explained the importance of the STARR
+					structure for answering interview questions, which I hadn't heard about before.
+				</p>
+				<p>
+					She gave us practical guidelines for how to nail the first "Tell me about
+					yourself" question at the beginning of interviews, and she made us think of
+					examples where we showed skills that employers look for, such as initiative,
+					teamwork and communication skills
+				</p>
+				<p>
+					At the end, we got into groups of 3 and took turns interviewing one another with
+					one observer taking note of any aspects that we should improve on. I think this
+					event will really stand to me next year when I'm preparing for the interview for
+					my first residency.
+				</p>
+			</div>
 		</main>
 		<Footer />
 	</body>
 </html>
 
 <style>
-	h1 {
+	section {
 		text-align: center;
-		margin: auto 0;
 		padding: 1em;
+	}
+	h1 {
+		margin-left: auto;
+		margin-right: auto;
 		font-size: 2.5rem;
 		max-width: 720px;
 	}
 	p {
 		width: 1000px;
+	}
+	.hilt-section {
+		overflow: hidden;
+		width: 1000px;
+	}
+	.hilt-image {
+		float: right;
+		max-width: 400px;
+		width: 40%;
+		height: auto;
+		border-radius: 6px;
+		margin: 0 0 1rem 1.5rem;
 	}
 </style>
