@@ -13,12 +13,11 @@ import hiltImage from "../assets/hilt.jpg";
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 	</head>
 	<body>
-		<BackgroundGrid />
 		<Header />
-		<main>
-			<section>
-				<h1>Reflections from Talks</h1>
-			</section>
+		<div>
+			<h1 class="mt-12">Reflections from Talks</h1>
+		</div>
+		<div class="mb-10">
 			<h2>Gillian's Place's Career Journey</h2>
 			<p>
 				Our ISE Public Engagement Officer, Gillian Place, gave us a talk walking us through
@@ -34,7 +33,9 @@ import hiltImage from "../assets/hilt.jpg";
 				mistake many times in my previous projects, and it is something I will remember for
 				all of my projects going forward.
 			</p>
+		</div>
 
+		<div class="mb-10">
 			<h2>Large company residency vs startup residency</h2>
 			<p>
 				Óran Fleming and Ciaran Lynch, both ISE students in their final years of the course,
@@ -57,7 +58,9 @@ import hiltImage from "../assets/hilt.jpg";
 				with you and those above you. I found this to be a really practical piece of advice
 				and something that I haven't heard from other ISE students before.
 			</p>
+		</div>
 
+		<div class="mb-10">
 			<h2>Hilt Interview Workshop</h2>
 			<div class="hilt-section">
 				<img class="hilt-image" src={hiltImage.src} alt="Hilt interview workshop" />
@@ -79,22 +82,12 @@ import hiltImage from "../assets/hilt.jpg";
 					my first residency.
 				</p>
 			</div>
-		</main>
+		</div>
 		<Footer />
 	</body>
 </html>
 
 <style>
-	section {
-		text-align: center;
-		padding: 1em;
-	}
-	h1 {
-		margin-left: auto;
-		margin-right: auto;
-		font-size: 2.5rem;
-		max-width: 720px;
-	}
 	p {
 		width: 1000px;
 	}

@@ -12,40 +12,75 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 	</head>
 	<body>
-		<BackgroundGrid />
 		<Header />
-		<main>
-			<h1>Devlopment Goals</h1>
-			<h2>Distrubted Systems</h2>
-			<aside>Deadline: March 2027</aside>
+		<h1 class="mt-12">Devlopment Goals</h1>
+		<h2>Distrubuted Systems</h2>
+		<aside>Deadline: March 2027</aside>
 
-			<p>
-				I plan to read{" "}
+		<p>
+			I plan to read{" "}
+			<a href="https://0-lucas.github.io/digital-garden/99.-Books/Martin-Kleppmann---Designing-Data-Intensive-Applications_-O’Reilly-Media-(2017).pdf">
+				Designing Data Intensive Applications
+			</a>{" "}
+			by Martin Kleppman, which I've heard is a great resource for learning about databases
+			and how to manage data-heavy systems.
+		</p>
+		<h2>Public Speaking</h2>
+		<aside>Deadline: End of 2026</aside>
+
+		<p>
+			I aim to give a talk, presentation, or attend any sort of public speaking event in order
+			to develop my public-speaking skills. Communication is a a huge part of software
+			engineering, so I believe that by giving a talk or presentation, I would be in a good
+			position for my first residency.
+		</p>
+
+		<h2>Attend A Hackathon</h2>
+		<aside>Deadline: March 2026</aside>
+
+		<p>
+			I would like to attend a hackathon outside of UL, in order to develop my problem solving
+			ability under time-pressure. This will help me when I'm working in a software company
+			where there are real deadlines for features to be shipped, and where my own innovative
+			ideas can be extremely valuable to the company.
+		</p>
+
+		<h2 class="resource-list-title">Resource List</h2>
+		<ul>
+			<li>
+				Designing Data Intensive Applications by Martin Kleppman{" "}
 				<a href="https://0-lucas.github.io/digital-garden/99.-Books/Martin-Kleppmann---Designing-Data-Intensive-Applications_-O’Reilly-Media-(2017).pdf">
-					<b>Designing Data Intensive Applications</b>
-				</a>{" "}
-				by Martin Kleppman, which I've heard is a great resource for learning about
-				databases and how to manage data-heavy systems.
-			</p>
-			<h2>Public Speaking</h2>
-			<aside>Deadline: End of 2026</aside>
-
-			<p>
-				I aim to give a talk, presentation, or attend any sort of public speaking event in
-				order to develop my public-speaking skills. Communication is a a huge part of
-				software engineering....
-			</p>
-		</main>
+					(link)
+				</a>
+			</li>
+			<li>
+				Martin Kleppman's Blog{" "}
+				<a href="https://martin.kleppmann.com/?utm_source=chatgpt.com">(link)</a>
+			</li>
+			<li>
+				The Pragmatic Engineer Podcast{" "}
+				<a href="https://www.youtube.com/@pragmaticengineer">(link)</a>
+			</li>
+			<li>
+				The Pragmatic Engineer Blog <a href="https://blog.pragmaticengineer.com">(link)</a>
+			</li>
+		</ul>
 		<Footer />
 	</body>
 </html>
 
 <style>
+	.resource-list-title {
+		margin-bottom: 1rem;
+	}
+
 	h2 {
 		margin-bottom: 0;
+		padding-bottom: 0;
 	}
 	aside {
 		font-size: 0.9rem;
 		font-style: italic;
+		margin-bottom: 0.5rem;
 	}
 </style>
