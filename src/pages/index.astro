@@ -14,103 +14,127 @@ import cvPdf from "../assets/cv.pdf";
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 	</head>
 	<body>
-		<BackgroundGrid />
 		<Header />
-		<section class="intro">
-			<h1>Oisín Mulhall</h1>
-			<p>
-				Studying Immersive Software Engineering at the University of Limerick. Interested in
-				building performant, elegant solutions across various domains from the web to bare
-				metal. <br />
-				<br />
-				Want to connect? Here is my{" "}
-				<a href="https://www.linkedin.com/in/omulhall/">LinkedIn</a>. Want to employ me?
-				Here is my <a href={cvPdf}>CV</a>.
-			</p>
-		</section>
-		<main>
-			<section class="about">
+		<div class="intro my-12">
+			<div class="intro-copy">
+				<h1>Oisín Mulhall</h1>
+				<p>
+					Software engineering student @ Immersive Software Engineering at the University
+					of Limerick. Interested in building solutions across mutliple domains, including
+					systems, embedded and distrubuted systems.
+				</p>
+			</div>
+			<nav class="profile-links" aria-label="Professional links">
+				<a href="https://www.linkedin.com/in/omulhall/">LinkedIn</a>
+				<a href={cvPdf}>
+					View CV <span class="file-type">(PDF)</span>
+				</a>
+				<a href="https://github.com/omulhall">GitHub</a>
+			</nav>
+		</div>
+
+		<div class="flex items-baseline gap-4">
+			<div class="w-sm">
+				<div class="scrollers">
+					<h3 class="text-center py-2">Technologies</h3>
+
+					<SkillScroller
+						client:load
+						items={["Java", "Python", "Rust", "C", "Git", "Linux"]}
+						speed={15}
+					/>
+
+					<h3 class="text-center py-2">Interests</h3>
+					<SkillScroller
+						client:load
+						items={["Systems", "Databases", "Embedded"]}
+						speed={15}
+					/>
+				</div>
+			</div>
+			<div class="w-2/3 divider">
 				<h2>About me</h2>
 				<p>
 					Born, bred and currently based in Limerick, Ireland. I'm currently a first year
-					@ Immersive Software Engineering, developing my craft under the guidance of
-					industry professionals, academics and entrepreneurs.
-				</p>
-				<p>
+					in Immersive Software Engineering, developing my craft under the guidance of
+					industry professionals, academics and founders.
+					<br />
+					<br />
 					My love for programming and software began when I was 16, when I decided to
-					learn a bit of HTML at freecodecamp.org. Since then I have worked on numerous
-					solo and group project including compilers, web engines, web apps and CLIs.
+					learn a bit of HTML at <code>freecodecamp.org.</code> Since then I have worked
+					on numerous solo and group project including compilers, web engines, web apps
+					and CLIs.
 				</p>
-			</section>
-			<section class="scrollers">
-				<h3 class="scroller-label">Technologies</h3>
-				<SkillScroller
-					client:load
-					items={["Java", "Python", "Rust", "C", "Git", "Linux"]}
-					speed={15}
-				/>
-				<h3 class="scroller-label">Interests</h3>
-				<SkillScroller
-					client:load
-					items={["Systems", "Databases", "Embedded"]}
-					speed={15}
-				/>
-			</section>
-		</main>
+			</div>
+		</div>
+
 		<Footer />
 	</body>
 </html>
 
 <style>
-	main {
-		display: flex;
-		align-items: flex-start;
-		flex-wrap: nowrap;
-		gap: 8rem;
-		width: 100%;
-		max-width: 100%;
-	}
-	main > * + * {
-		margin-left: 0;
-	}
-	.about {
-		flex: 1 1 0;
-		min-width: 0;
-		margin-left: 2rem;
+	.divider {
+		padding-left: 4rem;
+		border-left: 1px solid var(--accent);
 	}
 	.intro {
-		text-align: center;
-		padding: 1em;
+		display: grid;
+		grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
 	}
-
-	.intro h1,
-	.intro p {
-		max-width: 720px;
-		margin-left: auto;
-		margin-right: auto;
+	.intro-copy {
+		padding-right: 2rem;
 	}
-
-	.intro h1 {
-		font-size: 2.5rem;
+	.profile-links {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: flex-start;
+		gap: 0.75rem;
+		padding-left: 2rem;
+		border-left: 1px solid var(--accent);
+		font-size: 0.9rem;
 	}
-
+	.profile-links a {
+		padding: 0.25rem 0;
+		text-decoration: underline;
+		text-decoration-color: var(--accent);
+		text-underline-offset: 0.3em;
+	}
+	.profile-links a:hover {
+		text-decoration-color: currentColor;
+	}
+	.profile-links a:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 5px;
+	}
+	.file-type {
+		font-size: 0.8em;
+	}
 	.scrollers {
 		flex: 1 1 0;
 		min-width: 0;
-		max-width: 400px;
+		max-width: 600px;
 		display: flex;
 		flex-direction: column;
-		gap: 1rem;
-		padding: 2em 0;
+		padding: 0 0 2em;
 		margin-right: 2rem;
 	}
-
-	.scroller-label {
-		text-align: center;
-		margin-top: 0;
-	}
-
 	@media (max-width: 768px) {
+		.intro {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.intro-copy {
+			padding-right: 0;
+		}
+		.profile-links {
+			flex-direction: row;
+			flex-wrap: wrap;
+			justify-content: flex-start;
+			gap: 1.5rem;
+			padding: 1rem 0 0;
+			border-left: 0;
+			border-top: 1px solid var(--accent);
+		}
 		main {
 			flex-direction: column;
 			gap: 2rem;

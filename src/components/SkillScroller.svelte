@@ -172,11 +172,17 @@
         flex: 0 0 auto;
         padding: 0.35rem 0.9rem;
         margin-right: 0.75rem;
-        border: 1px solid rgb(var(--accent));
+        border: 1px solid var(--accent);
         border-radius: 1px;
         font-size: 0.85rem;
+        color: rgb(var(--gray));
         white-space: nowrap;
         user-select: none;
+    }
+
+    .skill-scroller-wrapper:hover .skill-scroller-item,
+    .skill-scroller-wrapper:hover .skill-grid-item {
+        color: black;
     }
 
     /* Expanded grid floats over the layout — does not affect document flow */
@@ -190,15 +196,15 @@
         grid-template-columns: 1fr 1fr;
         gap: 0.75rem;
         padding: 0.75rem;
-        background: rgb(var(--pastel-blue));
-        border: 1px solid rgb(var(--accent));
+        background: var(--pastel-blue);
+        border: 1px solid var(--accent);
         border-radius: 2px;
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     }
 
     .skill-grid-item {
         padding: 0.35rem 0.5rem;
-        border: 1px solid rgb(var(--accent));
+        border: 1px solid var(--accent);
         border-radius: 1px;
         font-size: 0.85rem;
         text-align: center;
