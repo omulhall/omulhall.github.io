@@ -21,6 +21,8 @@
     --beige: 90, 90, 85;
     --gray: 115, 115, 115;
     --gray-light: 229, 233, 240;
+    --aqua: #20465f;
+    --aqua-heavy: #004870;
     font-family: var(--font-libre-baskerville), serif;
     font-size: var(--font-size);
     line-height: var(--line-height);
@@ -57,6 +59,7 @@ main {
 }
 
 h1 {
+    color: var(--aqua-heavy);
     font-variant: tiling-caps;
     letter-spacing: 0.15em;
     font-size: 2.5rem;
@@ -64,6 +67,7 @@ h1 {
     line-height: calc(var(--line-height) * 1.5);
 }
 h2 {
+    color: var(--aqua);
     padding: 8px 0;
     font-size: 1.75rem;
     font-variant: all-small-caps;

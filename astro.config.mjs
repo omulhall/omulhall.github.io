@@ -10,34 +10,27 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://example.com",
-  integrations: [mdx(), sitemap(), svelte()],
+    site: "https://example.com",
+    integrations: [mdx(), sitemap(), svelte()],
 
-  fonts: [
-      {
-          provider: fontProviders.google(),
-          name: "Alegreya",
-          cssVariable: "--font-alegreya",
-          fallbacks: ["serif"],
-          options: {},
-      },
-      {
-          provider: fontProviders.google(),
-          name: "Alegreya SC",
-          cssVariable: "--font-alegreya-sc",
-          fallbacks: ["serif"],
-          options: {},
-      },
-      {
-          provider: fontProviders.google(),
-          name: "Libre Baskerville",
-          cssVariable: "--font-libre-baskerville",
-          fallbacks: ["serif"],
-          options: {},
-      },
-  ],
+    fonts: [
+        {
+            provider: fontProviders.google(),
+            name: "Libre Baskerville",
+            cssVariable: "--font-libre-baskerville",
+            fallbacks: ["serif"],
+            options: {},
+        },
+        {
+            provider: fontProviders.google(),
+            name: "PT Sans",
+            cssVariable: "--font-pt-sans",
+            fallbacks: ["sans-serif"],
+            options: {},
+        },
+    ],
 
-  vite: {
-    plugins: [tailwindcss()],
-  },
+    vite: {
+        plugins: [tailwindcss()],
+    },
 });
