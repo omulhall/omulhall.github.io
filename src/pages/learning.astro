@@ -5,6 +5,7 @@ import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 import hiltImage from "../assets/hilt.jpg";
+import gillianImage from "../assets/gillian.jpeg";
 ---
 
 <!doctype html>
@@ -19,6 +20,8 @@ import hiltImage from "../assets/hilt.jpg";
 		</div>
 		<div class="mb-10">
 			<h2>Gillian's Place's Career Journey</h2>
+			<img class="h-svh w-3xs" src={gillianImage.src} alt="Gillian Place's talk" />
+
 			<p>
 				Our ISE Public Engagement Officer, Gillian Place, gave us a talk walking us through
 				her career journey so far. She initially got an arts degree but when she saw the
@@ -63,7 +66,7 @@ import hiltImage from "../assets/hilt.jpg";
 		<div class="mb-10">
 			<h2>Hilt Interview Workshop</h2>
 			<div class="hilt-section">
-				<img class="hilt-image" src={hiltImage.src} alt="Hilt interview workshop" />
+				<img class="w-xs" src={hiltImage.src} alt="Hilt interview workshop" />
 				<p>
 					Sinéad English from Hilt gave us an interview workshop preparing us for our mock
 					interview that were coming up. She explained the importance of the STARR
@@ -83,6 +86,29 @@ import hiltImage from "../assets/hilt.jpg";
 				</p>
 			</div>
 		</div>
+		<div class="mb-10">
+			<h2>Shannonside Capital</h2>
+			<div class="hilt-section">
+				<p>
+					Brian Flynn, the founder of Shannonside Capital, delivered a talk to us about
+					his company and the type of work that they do. Shannonside Capital is an
+					investment management firm that uses software in order to aid their research.
+				</p>
+				<p>
+					He told us about how he finds companies that have a sustainable competitive
+					advantage by using AI-driven analysis of news, conference calls and other public
+					information. To explain the concept of sustainable competitive advantage
+					further, he took us through a case study of Zooplus, a European pet food company
+					that was able to take up 50% of the market share, beating companies like Amazon
+					due to their competitive advantage.
+				</p>
+				<p>
+					I found this take to be extremely informative, as it focused on the economics of
+					start-ups and it also really helped me get an insight into the type of work that
+					is done in the fin-tech sector.
+				</p>
+			</div>
+		</div>
 		<Footer />
 	</body>
 </html>
@@ -95,11 +121,9 @@ import hiltImage from "../assets/hilt.jpg";
 		overflow: hidden;
 		width: 1000px;
 	}
-	.hilt-image {
+	img {
 		float: right;
 		max-width: 400px;
-		width: 40%;
-		height: auto;
 		border-radius: 6px;
 		margin: 0 0 1rem 1.5rem;
 	}

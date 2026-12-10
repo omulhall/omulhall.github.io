@@ -1,6 +1,5 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
-import BackgroundGrid from "../components/BackgroundGrid.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
@@ -13,6 +12,67 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 	</head>
 	<body>
 		<Header />
+		<h1 class="mt-12">Key Strengths</h1>
+		<div>
+			<div class="grid grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)]">
+				<h2 class="py-0!">Teamwork</h2>
+				<p>
+					I am able to work proficiently within team settings by communicating
+					effectively, voicing my own opinions when neccessary, and not being afraid to
+					ask for help when blocked on a task.
+					<br />
+					<br />
+					Two group projects, a live leaderboard for a Robocode competition, and a system
+					info utility, both demonstrate this.
+				</p>
+			</div>
+
+			<div class="grid grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)]">
+				<h2 class="py-0!">Problem Solving</h2>
+				<p>
+					I can understand and reason through complex problems, including in unfamiliar
+					environments and large codebases.
+					<br />
+					<br />
+					This can be seen from my contributions to the open-source web engine Servo.
+				</p>
+				<p></p>
+			</div>
+		</div>
+		<h1>Professional Values</h1>
+		<div>
+			<div class="grid grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)]">
+				<h2 class="py-0!">Curiosity</h2>
+				<p>
+					I believe it is important to stay curious, to keep learning about new areas of
+					software development, and especially areas not covered in ISE. For example, I
+					had begun working on a compiler project at the start of this course, which I
+					have been tipping away at between assigments and exams. I look forward to having
+					the time to work on it again after this module is over!
+				</p>
+			</div>
+
+			<div class="grid grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)]">
+				<h2 class="py-0!">Integrity</h2>
+				<p>
+					From my experiences of working in team projects in ISE, I realise the importance
+					of being honest about your work and contributions and to hold yourself
+					accountable for any mistakes made in the project. I believe that this is the
+					only way to learn from my mistakes, and to progress in my career development.
+				</p>
+			</div>
+
+			<div class="grid grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)]">
+				<h2 class="py-0!">Perseverence</h2>
+				<p>
+					Through my contributions to complex open-source codebases and ISE team projects,
+					I have learned the importance of sticking through tough problems. Especially in
+					this age of LLMs and agentic coding, where it can be easy to offload your
+					problem-solving ability to an LLM, and trust in its output without
+					understanding.
+				</p>
+			</div>
+		</div>
 		<Footer />
 	</body>
 </html>
