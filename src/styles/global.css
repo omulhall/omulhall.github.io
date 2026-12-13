@@ -13,7 +13,7 @@
     --border-thickness: 1.5px;
     --page: 255, 255, 255;
     --accent: rgb(210, 210, 205);
-    --pastel-blue: rgb(238, 243, 245);
+    --pastel-blue: 238, 243, 245;
     --velvet: rgb(89, 14, 54);
     --deep-blue: rgb(13, 74, 132);
     --link: 66, 56, 90;
@@ -21,8 +21,10 @@
     --beige: 90, 90, 85;
     --gray: 115, 115, 115;
     --gray-light: 229, 233, 240;
-    --aqua: #20465f;
-    --aqua-heavy: #004870;
+    --aqua: 32, 70, 95;
+    --aqua-light: 210, 218, 223;
+    --aqua-heavy: 0, 72, 112;
+    --aqua-heavy-light: 204, 219, 226;
     font-family: var(--font-libre-baskerville), serif;
     font-size: var(--font-size);
     line-height: var(--line-height);
@@ -59,7 +61,7 @@ main {
 }
 
 h1 {
-    color: var(--aqua-heavy);
+    color: rgb(var(--aqua-heavy));
     font-variant: tiling-caps;
     letter-spacing: 0.15em;
     font-size: 2.5rem;
@@ -67,9 +69,10 @@ h1 {
     line-height: calc(var(--line-height) * 1.5);
 }
 h2 {
-    color: var(--aqua);
+    color: rgb(var(--aqua));
     padding: 8px 0;
     font-size: 1.75rem;
+    font-weight: 700;
     font-variant: all-small-caps;
     line-height: var(--line-height);
     letter-spacing: 0.125em;
@@ -88,7 +91,7 @@ a {
     color: rgb(var(--link));
 }
 a:hover {
-    color: purple;
+    color: var(--deep-blue);
 }
 p {
     text-align: justify;
@@ -100,6 +103,7 @@ p {
 ul {
     list-style-type: circle;
     padding-left: 3rem;
+    margin-bottom: 1rem;
 }
 textarea {
     width: 100%;
@@ -114,12 +118,11 @@ table {
 img {
     max-width: 100%;
     height: auto;
-    border-radius: 8px;
+    padding: 4px;
+    border: 1px solid black;
 }
 code {
-    padding: 2px 5px;
-    background-color: rgb(var(--gray-light));
-    border-radius: 0px;
+    font-style: italic;
 }
 pre {
     padding: 1.5em;

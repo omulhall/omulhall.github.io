@@ -1,11 +1,12 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
-import BackgroundGrid from "../components/BackgroundGrid.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 import hiltImage from "../assets/hilt.jpg";
 import gillianImage from "../assets/gillian.jpeg";
+import cianlynchImage from "../assets/cian_lynch.jpg";
+import shannonsideImage from "../assets/shannonside.jpg";
 ---
 
 <!doctype html>
@@ -15,12 +16,14 @@ import gillianImage from "../assets/gillian.jpeg";
 	</head>
 	<body>
 		<Header />
-		<div>
-			<h1 class="mt-12">Reflections from Talks</h1>
-		</div>
-		<div class="mb-10">
+		<h1 class="mt-12">Reflections from Talks</h1>
+		<div class="mb-10 flow-root w-full max-w-250">
 			<h2>Gillian's Place's Career Journey</h2>
-			<img class="h-svh w-3xs" src={gillianImage.src} alt="Gillian Place's talk" />
+			<img
+				class="w-50 mb-4 sm:mr-4 sm:float-left"
+				src={gillianImage.src}
+				alt="Gillian Place's talk"
+			/>
 
 			<p>
 				Our ISE Public Engagement Officer, Gillian Place, gave us a talk walking us through
@@ -38,8 +41,13 @@ import gillianImage from "../assets/gillian.jpeg";
 			</p>
 		</div>
 
-		<div class="mb-10">
+		<div class="mb-10 flow-root w-full max-w-250">
 			<h2>Large company residency vs startup residency</h2>
+			<img
+				class="w-xs mb-4 sm:ml-4 sm:float-right"
+				src={cianlynchImage.src}
+				alt="Large company residency vs startup residency talk"
+			/>
 			<p>
 				Óran Fleming and Ciaran Lynch, both ISE students in their final years of the course,
 				retold their experiences of their resedencies throughout ISE. Ciaran had taken one
@@ -63,68 +71,57 @@ import gillianImage from "../assets/gillian.jpeg";
 			</p>
 		</div>
 
-		<div class="mb-10">
+		<div class="mb-10 flow-root w-full max-w-250">
 			<h2>Hilt Interview Workshop</h2>
-			<div class="hilt-section">
-				<img class="w-xs" src={hiltImage.src} alt="Hilt interview workshop" />
-				<p>
-					Sinéad English from Hilt gave us an interview workshop preparing us for our mock
-					interview that were coming up. She explained the importance of the STARR
-					structure for answering interview questions, which I hadn't heard about before.
-				</p>
-				<p>
-					She gave us practical guidelines for how to nail the first "Tell me about
-					yourself" question at the beginning of interviews, and she made us think of
-					examples where we showed skills that employers look for, such as initiative,
-					teamwork and communication skills
-				</p>
-				<p>
-					At the end, we got into groups of 3 and took turns interviewing one another with
-					one observer taking note of any aspects that we should improve on. I think this
-					event will really stand to me next year when I'm preparing for the interview for
-					my first residency.
-				</p>
-			</div>
+			<img
+				class="w-xs mb-4 sm:mr-4 sm:float-left"
+				src={hiltImage.src}
+				alt="Hilt interview workshop"
+			/>
+			<p>
+				Sinéad English from Hilt gave us an interview workshop preparing us for our mock
+				interview that were coming up. She explained the importance of the STARR structure
+				for answering interview questions, which I hadn't heard about before.
+			</p>
+			<p>
+				She gave us practical guidelines for how to nail the first "Tell me about yourself"
+				question at the beginning of interviews, and she made us think of examples where we
+				showed skills that employers look for, such as initiative, teamwork and
+				communication skills
+			</p>
+			<p>
+				At the end, we got into groups of 3 and took turns interviewing one another with one
+				observer taking note of any aspects that we should improve on. I think this event
+				will really stand to me next year when I'm preparing for the interview for my first
+				residency.
+			</p>
 		</div>
-		<div class="mb-10">
+		<div class="mb-10 flow-root w-full max-w-250">
 			<h2>Shannonside Capital</h2>
-			<div class="hilt-section">
-				<p>
-					Brian Flynn, the founder of Shannonside Capital, delivered a talk to us about
-					his company and the type of work that they do. Shannonside Capital is an
-					investment management firm that uses software in order to aid their research.
-				</p>
-				<p>
-					He told us about how he finds companies that have a sustainable competitive
-					advantage by using AI-driven analysis of news, conference calls and other public
-					information. To explain the concept of sustainable competitive advantage
-					further, he took us through a case study of Zooplus, a European pet food company
-					that was able to take up 50% of the market share, beating companies like Amazon
-					due to their competitive advantage.
-				</p>
-				<p>
-					I found this take to be extremely informative, as it focused on the economics of
-					start-ups and it also really helped me get an insight into the type of work that
-					is done in the fin-tech sector.
-				</p>
-			</div>
+			<img
+				class="w-xs mb-4 sm:ml-4 sm:float-right"
+				src={shannonsideImage.src}
+				alt="Shannonside Capital talk"
+			/>
+			<p>
+				Brian Flynn, the founder of Shannonside Capital, delivered a talk to us about his
+				company and the type of work that they do. Shannonside Capital is an investment
+				management firm that uses software in order to aid their research.
+			</p>
+			<p>
+				He told us about how he finds companies that have a sustainable competitive
+				advantage by using AI-driven analysis of news, conference calls and other public
+				information. To explain the concept of sustainable competitive advantage further, he
+				took us through a case study of Zooplus, a European pet food company that was able
+				to take up 50% of the market share, beating companies like Amazon due to their
+				competitive advantage.
+			</p>
+			<p>
+				I found this take to be extremely informative, as it focused on the economics of
+				start-ups and it also really helped me get an insight into the type of work that is
+				done in the fin-tech sector.
+			</p>
 		</div>
 		<Footer />
 	</body>
 </html>
-
-<style>
-	p {
-		width: 1000px;
-	}
-	.hilt-section {
-		overflow: hidden;
-		width: 1000px;
-	}
-	img {
-		float: right;
-		max-width: 400px;
-		border-radius: 6px;
-		margin: 0 0 1rem 1.5rem;
-	}
-</style>

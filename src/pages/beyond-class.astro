@@ -1,9 +1,9 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
-import BackgroundGrid from "../components/BackgroundGrid.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+import robocodeImg from "../assets/robocode.png";
 ---
 
 <!doctype html>
@@ -13,6 +13,38 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 	</head>
 	<body>
 		<Header />
+		<h1 class="mt-12">Robocode Committee</h1>
+		<img src={robocodeImg.src} class="float-right w-sm ml-4" />
+		<p>
+			As part of my Object Oriented Programming module, I volunteered to be apart of the
+			Robocode commitee which oversaw the competition's structure and entry submission
+			process.
+		</p>
+		<p>
+			I helped contribute to the design of the tournament by achieving a balance between
+			competition and learning.
+		</p>
+		<p>
+			I developed a{" "}
+			<a class="underline" href="https://github.com/LB2700/Roboware">
+				live leaderboard
+			</a>{" "}
+			alongside other committee members so that participants could see updated scores in
+			real-time as games took place.
+		</p>
+
+		<p>
+			I believe I have developed my communication and organisational skills through
+			communicating my own opinions about how the competition should be run, and by listening
+			to other's opinions as well.
+		</p>
+		<p>
+			A lesson that really stood out to me during this experience was the importance of each
+			member communicating on a weekly or daily basis about what they are currently working
+			on. This is because we ran into an issue where three of us had three different solutions
+			to the same problem, as a reuslt of not communicating. I hope to remember this lesson
+			going forward as it will make me a better team member.
+		</p>
 		<Footer />
 	</body>
 </html>

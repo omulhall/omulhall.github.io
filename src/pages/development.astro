@@ -1,9 +1,10 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
-import BackgroundGrid from "../components/BackgroundGrid.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+import libraryImage from "../assets/library.png";
+import comporgImage from "../assets/comp_org.jpeg";
 ---
 
 <!doctype html>
@@ -13,6 +14,66 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 	</head>
 	<body>
 		<Header />
+		<h1 class="mt-12">How I've Developed</h1>
+
+		<div class="flow-root w-full max-w-250">
+			<h2>Library Assignment Toolkit</h2>
+			<img src={libraryImage.src} class="float-right w-md ml-4" />
+			<p>
+				I completed the Library Assignment Tooklit offered by UL, which helps students
+				understand that types of written assignments and how to approach them.
+			</p>
+
+			<p>
+				I learned that sources can be split into two types: academic and non-academic. Both
+				of these source types have to be used differently as most of the time academic
+				sources are more reliable. I learned how <b>Google Scholar</b> can be used to
+				findacademic sources and how to use UL's library search more effectively by using
+				boolean operators such as OR and AND in search queries. I also found out the
+				difference between misinformation and disinformation, which I wasn't even aware of
+				before.
+			</p>
+			<p>
+				After completing the module, I took a quiz based on it and got ~90%. From completing
+				this toolkit, I believe it will help me when completing my capstone project for my
+				Maths module, where I have to give at least two credible sources that have helped me
+				understand the goal of the project.
+			</p>
+		</div>
+
+		<div class="flow-root w-full max-w-250">
+			<h2>Computer Organisation Group Project</h2>
+			<img src={comporgImage.src} class="float-left w-md mr-4" />
+			<p>
+				Last block, I had a Computer Organisation module where I was placed in a group and
+				had to complete a project to present and defend at the end of the module.
+			</p>
+			<p>
+				Firstly, I created the GitHub repository where we could all collaborate and push our
+				changes to. I then helped organise a time and a place where we could meet up and
+				plan what the project would look like, and what each of us should work on. In the
+				meantime, I completed most of the main requirements of the project and I also
+				contributed to a unique extension we came up with, which would make our project
+				unique.
+			</p>
+			<p>
+				When it came around for the defense, I was able to successfully answer any technical
+				questions surrounding the project, and I was able to explain all parts of the
+				projects, not just the parts I worked on. Through this, I believe I have developed
+				my technical skills while similtanously developing my teamwork and communication
+				skills.
+			</p>
+			<p>
+				I look forward to being a member of future group projects, where I can become a
+				better teammate, and eventually a better colleague when I go on to my first
+				residency.
+			</p>
+
+			<a href="https://github.com/omulhall/cs4421-comp-org-project" class="underline">
+				The repo can be found here.
+			</a>
+		</div>
+
 		<Footer />
 	</body>
 </html>
