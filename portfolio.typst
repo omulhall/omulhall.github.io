@@ -24,6 +24,8 @@
 ]
 #show link: set text(fill: rgb(10, 30, 80), style: "oblique")
 
+#h(1fr)#link("https://omulhall.page")[omulhall.page]
+
 = About me
 #text[Software engineering student @ Immersive Software Engineering at the University of Limerick. Interested in building solutions across mutliple domains, including systems, embedded and distrubuted systems.]
 
