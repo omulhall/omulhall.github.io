@@ -18,21 +18,8 @@ import HeaderLink from "./HeaderLink.astro";
 </header>
 <style>
 	nav {
-		position: relative;
-		isolation: isolate;
-		font-family: "Lucida Grande", var(--font-pt-sans), "Verdana", sans-serif;
-	}
-	nav::before {
-		content: "";
-		position: absolute;
-		inset: 0;
-		z-index: -1;
-		pointer-events: none;
-		background: repeating-linear-gradient(0deg, #f3f5f7 0 2px, #e8ebee 2px 4px);
-		mask-image:
-			linear-gradient(to right, transparent, black 18%, black 82%, transparent),
-			linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
-		mask-composite: intersect;
+		font-family: var(--font-libre-baskerville), serif;
+		font-style: italic;
 	}
 	.navigation-links {
 		display: flex;

@@ -196,7 +196,9 @@
         grid-template-columns: 1fr 1fr;
         gap: 0.75rem;
         padding: 0.75rem;
-        background: var(--pastel-blue);
+        background: rgb(var(--pastel-blue), 0.6);
+        -webkit-backdrop-filter: blur(1px);
+        backdrop-filter: blur(12px);
         border: 1px solid var(--accent);
         border-radius: 2px;
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
@@ -204,7 +206,7 @@
 
     .skill-grid-item {
         padding: 0.35rem 0.5rem;
-        border: 1px solid var(--accent);
+        border: 1px solid rgba(0, 0, 0, 0.2);
         border-radius: 1px;
         font-size: 0.85rem;
         text-align: center;

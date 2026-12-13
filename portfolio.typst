@@ -1,0 +1,170 @@
+#set text(
+  font: "Libre Baskerville",
+  size: 10pt,
+  kerning: true,
+)
+#set page(
+  margin: 5em,
+)
+#set par(first-line-indent: 1.5em, spacing: 1.2em, justify: true)
+#set heading(level: auto)
+#set list(indent: 1em)
+
+
+#show title: set text(size: 24pt, weight: "medium")
+#show heading: set text(size: 1.2em, weight: "semibold")
+#show heading.where(level: 1): set align(center)
+#show heading.where(level: 3): set text(style: "italic")
+#show divider: it => block(
+  above: 16pt,
+  below: 16pt,
+)[
+  #set align(center)
+  #line(length: 100%, stroke: 0.5pt)
+]
+#show link: set text(fill: rgb(10, 30, 80), style: "oblique")
+
+= About me
+#text[Software engineering student @ Immersive Software Engineering at the University of Limerick. Interested in building solutions across mutliple domains, including systems, embedded and distrubuted systems.]
+
+#text[Born, bred and currently based in Limerick, Ireland. I'm currently a first year in Immersive Software Engineering, developing my craft under the guidance of industry professionals, academics and founders.]
+
+#text[My love for programming and software began when I was 16, when I decided to learn a bit of HTML at freecodecamp.org. Since then I have worked on numerous solo and group projects including compilers, web engines, and CLIs.]
+
+
+= Learn more
+== Key Strengths
+=== Teamwork
+
+#text[I am able to work proficiently within team settings by communicating effectively, voicing my own opinions when neccessary, and not being afraid to ask for help when blocked on a task.
+
+  Two group projects, a live leaderboard for a Robocode competition, and a system info utility, both demonstrate this.]
+
+=== Problem Solving
+#text[I can understand and reason through complex problems, including in unfamiliar environments and large codebases.
+  \ \
+  This can be seen from my contributions to the open-source web engine Servo
+]
+
+
+== Professional Values
+=== Curiosity
+
+#text[
+  I believe it is important to stay curious, to keep learning about new areas of software development, and especially areas not covered in ISE. For example, I had begun working on a compiler project at the start of this course, which I have been tipping away at between assigments and exams. I look forward to having the time to work on it again after this module is over!]
+
+=== Integrity
+#text[
+  From my experiences of working in team projects in ISE, I realise the importance of being honest about your work and contributions and to hold yourself accountable for any mistakes made in the project. I believe that this is the only way to learn from my mistakes, and to progress in my career development.
+]
+
+=== Perseverence
+#text[
+  Through my contributions to complex open-source codebases and ISE team projects, I have learned the importance of sticking through tough problems. Especially in this age of LLMs and agentic coding, where it can be easy to offload your problem-solving ability to an LLM, and trust in its output without understanding.
+]
+
+= Reflections from Talks
+== Gillian's Place's Career Journey
+#text[Our ISE Public Engagement Officer, Gillian Place, gave us a talk walking us through her career journey so far. She initially got an arts degree but when she saw the increase in demand for software engineers after the dot com crash, she took the opportunity to pivot and reskill. This showed me the importance of not being afraid to pivot your career path in reaction to industry demands.
+
+  If there was one thing to take from the talk Gillian told us, it would be that building it right ≠ building the right thing. I feel I have made this mistake many times in my previous projects, and it is something I will remember for all of my projects going forward.]
+
+== Large company residency vs startup residency
+#text[Óran Fleming and Ciaran Lynch, both ISE students in their final years of the course, retold their experiences of their resedencies throughout ISE. Ciaran had taken one of his resendencies at a young startup where he was able to talk with and even challenge the founder with his ideas. His story opened up a possibility that I didn't even know was possible through ISE.
+
+  Óran won the Student Volunteer Of The Year award for 2025, something that he didn't even know he was nominated for! What I understood from this is that if you are passionate about a certain issue or field, and you work consistenly at it, then success will come your way.
+
+  Ciaran also advised us to accept and learn office politics as part of the job when working for large multi-nationals and to be a respectful teammate to those working with you and those above you. I found this to be a really practical piece of advice and something that I haven't heard from other ISE students before.]
+
+== Hilt Interview Workshop
+#text[Sinéad English from Hilt gave us an interview workshop preparing us for our mock interview that were coming up. She explained the importance of the STARR structure for answering interview questions, which I hadn't heard about before.
+
+  She gave us practical guidelines for how to nail the first "Tell me about yourself" question at the beginning of interviews, and she made us think of examples where we showed skills that employers look for, such as initiative, teamwork and communication skills
+
+  At the end, we got into groups of 3 and took turns interviewing one another with one observer taking note of any aspects that we should improve on. I think this event will really stand to me next year when I'm preparing for the interview for my first residency.]
+
+== Shannonside Capital
+#text[Brian Flynn, the founder of Shannonside Capital, delivered a talk to us about his company and the type of work that they do. Shannonside Capital is an investment management firm that uses software in order to aid their research.
+
+  He told us about how he finds companies that have a sustainable competitive advantage by using AI-driven analysis of news, conference calls and other public information. To explain the concept of sustainable competitive advantage further, he took us through a case study of Zooplus, a European pet food company that was able to take up 50% of the market share, beating companies like Amazon due to their competitive advantage.
+
+  I found this take to be extremely informative, as it focused on the economics of start-ups and it also really helped me get an insight into the type of work that is done in the fin-tech sector.]
+
+= Industry
+== Tines Hackathon
+=== Tines talk
+#text[Two former ISE students, now working and representing Tines, hosted a hackathon for us 1st year ISE students. Before the work begun, we got a talk from two Tines managers Seamus & Nico about their engineering philosphy at Tines and what they expect from interns coming from ISE.
+  \ \
+  Tines' engineering philosophy can be summarised as:
+
+  - Ship fast, iterate often
+  - Feedback is core to innovation
+  - Don't ship things that aren't needed
+
+  They expect their interns to :
+
+  - Be able to work as an engineer; solve real problems
+  - Be interested in building solutions and solving problems already
+  - Be able to understand decisions made in the project; undestand the archetecture.
+]
+
+=== The Hackathon
+#text[We were given 3 problem statements: A society treasurer who can't know who is going to the event or not and who has paid.
+  Students who all craft their notes for the exam, but have no way to share material.
+  A food bank that doesn't know who is doing what and when.
+
+  Our team chose the food bank problem as our base. We came up with a resource and event management system for charities and volunteers which would allow both parties to know what exactly is going on, and to make it easy for volunteers to contribute to tasks.
+
+  Sadly, we took a long time to get started working on our product as I was too worried that we were too focused on the solution rather than the problem itself. Yet it still was an invaluable experience, as this was my first hackathon.
+
+  What I will take into consideration going forward is to manage my time better under deadline pressure, as this is what I will have to do when I will be working in a real software company with real problems and real deadlines.]
+
+= Beyond Class
+== Robocode Committee
+#text[As part of my Object Oriented Programming module, I volunteered to be apart of the Robocode commitee which oversaw the competition's structure and entry submission process.
+
+  I helped contribute to the design of the tournament by achieving a balance between competition and learning.
+
+  I developed a live leaderboard alongside other committee members so that participants could see updated scores in real-time as games took place.
+
+  I believe I have developed my communication and organisational skills through communicating my own opinions about how the competition should be run, and by listening to other's opinions as well.
+
+  A lesson that really stood out to me during this experience was the importance of each member communicating on a weekly or daily basis about what they are currently working on. This is because we ran into an issue where three of us had three different solutions to the same problem, as a reuslt of not communicating. I hope to remember this lesson going forward as it will make me a better team member.]
+
+= Development
+== How I've Developed
+=== Library Assignment Toolkit
+#text[I completed the Library Assignment Tooklit offered by UL, which helps students understand that types of written assignments and how to approach them.
+
+  I learned that sources can be split into two types: academic and non-academic. Both of these source types have to be used differently as most of the time academic sources are more reliable. I learned how Google Scholar can be used to findacademic sources and how to use UL's library search more effectively by using boolean operators such as OR and AND in search queries. I also found out the difference between misinformation and disinformation, which I wasn't even aware of before.
+
+  After completing the module, I took a quiz based on it and got ~90%. From completing this toolkit, I believe it will help me when completing my capstone project for my Maths module, where I have to give at least two credible sources that have helped me understand the goal of the project.]
+
+=== Computer Organisation Group Project
+#text[Last block, I had a Computer Organisation module where I was placed in a group and had to complete a project to present and defend at the end of the module.
+
+  Firstly, I created the GitHub repository where we could all collaborate and push our changes to. I then helped organise a time and a place where we could meet up and plan what the project would look like, and what each of us should work on. In the meantime, I completed most of the main requirements of the project and I also contributed to a unique extension we came up with, which would make our project unique.
+
+  When it came around for the defense, I was able to successfully answer any technical questions surrounding the project, and I was able to explain all parts of the projects, not just the parts I worked on. Through this, I believe I have developed my technical skills while similtanously developing my teamwork and communication skills.
+
+  I look forward to being a member of future group projects, where I can become a better teammate, and eventually a better colleague when I go on to my first residency. \ \
+  The repo can be found here.]
+
+= Next?
+== Devlopment Goals
+=== Distrubuted Systems (Deadline: March 2027)
+#text[I plan to read Designing Data Intensive Applications by Martin Kleppman, which I've heard is a great resource for learning about databases and how to manage data-heavy systems.]
+
+=== Public Speaking (Deadline: End of 2026)
+#text[I aim to give a talk, presentation, or attend any sort of public speaking event in order to develop my public-speaking skills. Communication is a a huge part of software engineering, so I believe that by giving a talk or presentation, I would be in a good position for my first residency.]
+
+=== Attend A Hackathon (Deadline: March 2026)
+#text[I would like to attend a hackathon outside of UL, in order to develop my problem solving ability under time-pressure. This will help me when I'm working in a software company where there are real deadlines for features to be shipped, and where my own innovative ideas can be extremely valuable to the company.]
+
+=== Resource List
+#text[
+  - Designing Data Intensive Applications by Martin Kleppman (link)
+  - Martin Kleppman's Blog (link)
+  - The Pragmatic Engineer Podcast (link)
+  - The Pragmatic Engineer Blog (link)
+]

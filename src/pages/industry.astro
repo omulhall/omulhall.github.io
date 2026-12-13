@@ -1,9 +1,10 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
-import BackgroundGrid from "../components/BackgroundGrid.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+import tinesImage from "../assets/tines.jpeg";
+import hackathonImage from "../assets/hackathon.jpeg";
 ---
 
 <!doctype html>
@@ -13,7 +14,76 @@ import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 	</head>
 	<body>
 		<Header />
-		<h1>Industry Events</h1>
+		<h1 class="mt-12">Industry Events</h1>
+		<h2>Tines Hackathon</h2>
+		<h3 class="relative py-4 text-[1.1rem]">Tines Talk</h3>
+		<p>
+			Two former ISE students, now working and representing <b>Tines</b>, hosted a hackathon
+			for us 1st year ISE students. Before the work begun, we got a talk from two Tines
+			managers Seamus & Nico about their engineering philosphy at Tines and what they expect
+			from interns coming from ISE.
+		</p>
+
+		<div class="flex mb-8">
+			<div>
+				<p>Tines' engineering philosophy can be summarised as:</p>
+				<ul>
+					<li>Ship fast, iterate often</li>
+					<li>Feedback is core to innovation</li>
+					<li>Don't ship things that aren't needed</li>
+				</ul>
+
+				<p>They expect their interns to :</p>
+				<ul>
+					<li>Be able to work as an engineer; solve real problems</li>
+					<li>Be interested in building solutions and solving problems already</li>
+					<li>
+						Be able to understand decisions made in the project; undestand the
+						archetecture.
+					</li>
+				</ul>
+			</div>
+
+			<img src={tinesImage.src} class="w-sm ml-6 float-right" />
+		</div>
+
+		<h3 class="relative py-4 text-[1.1rem]">The Hackathon</h3>
+		<div class="flex flex-col gap-4 mb-4">
+			<p>We were given 3 problem statements:</p>
+			<div class="inline-flex flex-row -space-x-4 mb-4 isolate">
+				<div class="flex-1 border bg-white p-8 drop-shadow-lg z-0">
+					A society treasurer who can't know who is going to the event or not and who has
+					paid.
+				</div>
+				<div class="flex-1 border bg-white drop-shadow-lg p-8 z-10">
+					Students who all craft their notes for the exam, but have no way to share
+					material.
+				</div>
+				<div class="flex-1 border bg-white drop-shadow-lg p-8 z-20">
+					A food bank that doesn't know who is doing what and when.
+				</div>
+			</div>
+		</div>
+
+		<img src={hackathonImage.src} class="w-sm ml-6 p-4 h-sm float-right" />
+
+		<p>
+			Our team chose the food bank problem as our base. We came up with a resource and event
+			management system for charities and volunteers which would allow both parties to know
+			what exactly is going on, and to make it easy for volunteers to contribute to tasks.
+		</p>
+
+		<p>
+			Sadly, we took a long time to get started working on our product as I was too worried
+			that we were too focused on the solution rather than the problem itself. Yet it still
+			was an invaluable experience, as this was my first hackathon.
+		</p>
+
+		<p>
+			What I will take into consideration going forward is to manage my time better under
+			deadline pressure, as this is what I will have to do when I will be working in a real
+			software company with real problems and real deadlines.
+		</p>
 		<Footer />
 	</body>
 </html>
