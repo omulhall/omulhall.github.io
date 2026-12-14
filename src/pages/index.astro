@@ -5,6 +5,7 @@ import Header from "../components/Header.astro";
 import SkillScroller from "../components/SkillScroller.svelte";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 import cvPdf from "../assets/cv.pdf";
+import portfolioImg from "../assets/portfolio.jpeg";
 ---
 
 <!doctype html>
@@ -15,6 +16,7 @@ import cvPdf from "../assets/cv.pdf";
 	<body>
 		<Header />
 		<div class="intro my-12">
+			<img src={portfolioImg.src} class="intro-photo" alt="Oisín Mulhall" />
 			<div class="intro-copy">
 				<h1>Oisín Mulhall</h1>
 				<p>
@@ -81,12 +83,16 @@ import cvPdf from "../assets/cv.pdf";
 	}
 	.intro {
 		display: grid;
-		grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+		grid-template-columns: 200px minmax(0, 3fr) minmax(0, 1fr);
+		align-items: start;
+		column-gap: 2rem;
+		row-gap: 1.5rem;
 	}
-	.intro-copy {
-		padding-right: 2rem;
+	.intro-copy h1 {
+		padding-top: 0;
 	}
 	.profile-links {
+		align-self: stretch;
 		display: flex;
 		flex-direction: column;
 		justify-content: center;
@@ -123,12 +129,10 @@ import cvPdf from "../assets/cv.pdf";
 	}
 	@media (max-width: 768px) {
 		.intro {
-			grid-template-columns: minmax(0, 1fr);
-		}
-		.intro-copy {
-			padding-right: 0;
+			grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
 		}
 		.profile-links {
+			grid-column: 1 / -1;
 			flex-direction: row;
 			flex-wrap: wrap;
 			justify-content: flex-start;
@@ -145,6 +149,11 @@ import cvPdf from "../assets/cv.pdf";
 		.scrollers {
 			flex-basis: auto;
 			width: 100%;
+		}
+	}
+	@media (max-width: 480px) {
+		.intro {
+			grid-template-columns: minmax(0, 1fr);
 		}
 	}
 </style>
